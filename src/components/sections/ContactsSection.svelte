@@ -32,7 +32,7 @@
 		id="contacts-title"
 		class="xs:text-3xl text-xl font-extrabold opacity-0 sm:text-5xl md:text-7xl"
 	>
-		Contacts
+		Контакты
 	</h2>
 	<ul id="contacts-list" class="flex w-full justify-end gap-1.5">
 		<li

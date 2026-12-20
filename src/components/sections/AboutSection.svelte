@@ -7,6 +7,18 @@
 
 	const highlights = new Set(['2022', 'frontend']);
 	const plainText = text.replace(/[\[\]]/g, '');
+	const technologies = [
+		{ name: 'TypeScript', icon: '/ts.svg' },
+		{ name: 'JavaScript', icon: '/js.svg' },
+		{ name: 'React', icon: '/react.svg' },
+		{ name: 'Python', icon: '/python.svg' },
+		{ name: 'Rust', icon: '/rust.svg' },
+		{ name: 'Svelte', icon: '/svelte.svg' },
+		{ name: 'Tailwind CSS', icon: '/tailwindcss.svg' },
+		{ name: 'Django REST Framework', icon: '/drf.svg' },
+		{ name: 'PocketBase', icon: '/pocketbase.svg' },
+		{ name: 'SQLite', icon: '/sqlite.svg' }
+	];
 
 	const toToken = (raw: string) => ({
 		raw,
@@ -157,12 +169,24 @@
 		{/each}
 	</p>
 	<h1 id="logo-heading" class="mt-5 text-3xl">Стек:</h1>
-	<ul id="tech-logo-list" class="">
-		<img
-			loading="lazy"
-			src="/js.svg"
-			alt="JavaScript"
-			class="tech-logo xs:w-18 w-14 rounded-lg opacity-0 sm:w-24 md:w-28 lg:w-32 xl:w-28 2xl:w-32"
-		/>
+	<ul
+		id="tech-logo-list"
+		aria-label="Technologies and languages"
+		class="mt-3 flex flex-wrap gap-2 md:gap-5 lg:gap-8"
+	>
+		{#each technologies as { name, icon }}
+			<li>
+				<img
+					loading="lazy"
+					src={icon}
+					alt={name}
+					class="tech-logo h-16 w-16 rounded-lg object-contain opacity-0 sm:h-20 sm:w-20 md:h-24 md:w-24"
+				/>
+			</li>
+		{/each}
 	</ul>
+	<p class="mt-3 text-sm text-zinc-500 sm:text-base">
+		Также: React Native (Expo), Next.js, MUI, Three.js, React Query, Flask, REST API, Git, Docker,
+		GitHub Actions, Vite и Vercel.
+	</p>
 </section>

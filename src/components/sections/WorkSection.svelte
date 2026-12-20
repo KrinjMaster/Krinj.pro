@@ -76,74 +76,21 @@
 					class="img-container my-auto flex h-[60vh] w-[85vw] flex-col items-center rounded-3xl bg-[#0b0b0b] opacity-0 lg:h-[79vh] lg:w-[50vw]"
 				>
 					<header
-						class="shadow-card-image h-[40%] w-full rounded-t-3xl bg-[url('/pong.webp')] bg-cover"
+						class="shadow-card-image h-[40%] w-full rounded-t-3xl bg-[url('/ravissant.webp')] bg-contain bg-[50%_50%] bg-no-repeat"
 					></header>
 					<h2
 						class="xs:text-3xl relative bottom-4 text-center text-xl font-extrabold md:bottom-8 md:text-6xl"
 					>
-						CHIP8 Emulator
-					</h2>
-					<div
-						class="xs:text-md flex flex-wrap justify-center gap-2.5 text-[10px] sm:text-xl md:gap-5 md:text-2xl"
-					>
-						<span
-							class="flex h-fit w-fit items-center rounded-xl px-5 py-1 text-center ring-2 ring-orange-600 transition-all duration-300 hover:bg-orange-600"
-						>
-							Rust
-						</span>
-					</div>
-					<p class="xs:text-lg my-5 px-2.5 text-center text-[12px] md:text-3xl">
-						Built a simple game console emulator with Rust that can run old games from the 70s. Was
-						one of my first projects built with Rust.
-					</p>
-				</div>
-			</li>
-			<li class="flex w-screen flex-[0_0_auto] justify-center">
-				<div
-					class="img-container my-auto flex h-[60vh] w-[85vw] flex-col items-center rounded-3xl bg-[#0b0b0b] opacity-0 lg:h-[79vh] lg:w-[50vw]"
-				>
-					<header
-						class="shadow-card-image h-[40%] w-full rounded-t-3xl bg-[url('/gradykrueger.webp')] bg-cover bg-[50%_50%] bg-no-repeat"
-					></header>
-					<h2
-						class="xs:text-3xl relative bottom-4 text-center text-xl font-extrabold md:bottom-8 md:text-6xl"
-					>
-						Grady Krueger
+						Ravissant
 					</h2>
 					<div
 						class="xs:text-md flex flex-wrap justify-center gap-2.5 px-2.5 text-[10px] sm:text-xl md:gap-5 md:text-2xl"
 					>
 						<span
-							class="flex h-fit w-fit items-center rounded-xl px-5 py-1 text-center ring-2 ring-blue-600 transition-all duration-300 hover:bg-blue-600"
+							class="flex h-fit w-fit items-center rounded-xl px-5 py-1 text-center ring-2 ring-blue-700 transition-all duration-300 hover:bg-blue-700"
 						>
-							Python
+							React Native
 						</span>
-						<span
-							class="flex h-fit w-fit items-center rounded-xl px-5 py-1 text-center ring-2 transition-all duration-300 hover:bg-white hover:text-black hover:ring-white"
-						>
-							OpenCV
-						</span>
-					</div>
-					<p class="xs:text-lg my-5 px-5 text-center text-[12px] md:text-3xl">
-						Telegram bot that helps teachers check their student's tests automatically.
-					</p>
-				</div>
-			</li>
-			<li class="flex w-screen flex-[0_0_auto] justify-center">
-				<div
-					class="img-container my-auto flex h-[60vh] w-[85vw] flex-col items-center rounded-3xl bg-[#0b0b0b] opacity-0 lg:h-[79vh] lg:w-[50vw]"
-				>
-					<header
-						class="shadow-card-image h-[40%] w-full rounded-t-3xl bg-[url('/rps-cli.webp')] bg-cover bg-[50%_50%] bg-no-repeat"
-					></header>
-					<h2
-						class="xs:text-3xl relative bottom-4 text-center text-xl font-extrabold md:bottom-8 md:text-6xl"
-					>
-						RPS Cli Game
-					</h2>
-					<div
-						class="xs:text-md flex flex-wrap justify-center gap-2.5 text-[10px] sm:text-xl md:gap-5 md:text-2xl"
-					>
 						<span
 							class="flex h-fit w-fit items-center rounded-xl px-5 py-1 text-center ring-2 ring-orange-600 transition-all duration-300 hover:bg-orange-600"
 						>
@@ -151,8 +98,8 @@
 						</span>
 					</div>
 					<p class="xs:text-lg my-5 px-5 text-center text-[12px] md:text-3xl">
-						Rock, Paper, Scissors CLI game built in Rust that challangers user to try to beat word's
-						best RPS AI (allegedly).
+						Приложение для подсчёта калорий, работает без интернета, с возможностью сканирования
+						штрих-кодов продуктов и сохранением истории питания.
 					</p>
 				</div>
 			</li>
@@ -183,7 +130,38 @@
 						</span>
 					</div>
 					<p class="xs:text-lg my-5 px-5 text-center text-[12px] md:text-3xl">
-						Website with olympiads for different subject such as math, CS and more.
+						Сайт с олимпиадами по различным предметам, включая математику, информатику и другие.
+					</p>
+				</div>
+			</li>
+			<li class="flex w-screen flex-[0_0_auto] justify-center">
+				<div
+					class="img-container my-auto flex h-[60vh] w-[85vw] flex-col items-center rounded-3xl bg-[#0b0b0b] opacity-0 lg:h-[79vh] lg:w-[50vw]"
+				>
+					<header
+						class="shadow-card-image h-[40%] w-full rounded-t-3xl bg-[url('/gradykrueger.webp')] bg-cover bg-[50%_50%] bg-no-repeat"
+					></header>
+					<h2
+						class="xs:text-3xl relative bottom-4 text-center text-xl font-extrabold md:bottom-8 md:text-6xl"
+					>
+						Grady Krueger
+					</h2>
+					<div
+						class="xs:text-md flex flex-wrap justify-center gap-2.5 px-2.5 text-[10px] sm:text-xl md:gap-5 md:text-2xl"
+					>
+						<span
+							class="flex h-fit w-fit items-center rounded-xl px-5 py-1 text-center ring-2 ring-blue-600 transition-all duration-300 hover:bg-blue-600"
+						>
+							Python
+						</span>
+						<span
+							class="flex h-fit w-fit items-center rounded-xl px-5 py-1 text-center ring-2 transition-all duration-300 hover:bg-white hover:text-black hover:ring-white"
+						>
+							OpenCV
+						</span>
+					</div>
+					<p class="xs:text-lg my-5 px-5 text-center text-[12px] md:text-3xl">
+						Telegram-бот, который помогает учителям автоматически проверять тесты учеников.
 					</p>
 				</div>
 			</li>
@@ -214,7 +192,7 @@
 						</span>
 					</div>
 					<p class="xs:text-lg my-5 px-5 text-center text-[12px] md:text-3xl">
-						Webste that helps you with expanding your English vocabulary.
+						Веб-сайт, который помогает расширить словарный запас английского языка.
 					</p>
 				</div>
 			</li>
@@ -223,30 +201,25 @@
 					class="img-container my-auto flex h-[60vh] w-[85vw] flex-col items-center rounded-3xl bg-[#0b0b0b] opacity-0 lg:h-[79vh] lg:w-[50vw]"
 				>
 					<header
-						class="shadow-card-image h-[40%] w-full rounded-t-3xl bg-[url('/forecast.webp')] bg-cover bg-[50%_50%] bg-no-repeat"
+						class="shadow-card-image h-[40%] w-full rounded-t-3xl bg-[url('/pong.webp')] bg-cover"
 					></header>
 					<h2
 						class="xs:text-3xl relative bottom-4 text-center text-xl font-extrabold md:bottom-8 md:text-6xl"
 					>
-						Krinj Forecast
+						Эмулятор CHIP8
 					</h2>
 					<div
-						class="xs:text-md flex flex-wrap justify-center gap-2.5 px-2.5 text-[10px] sm:text-xl md:gap-5 md:text-2xl"
+						class="xs:text-md flex flex-wrap justify-center gap-2.5 text-[10px] sm:text-xl md:gap-5 md:text-2xl"
 					>
 						<span
-							class="flex h-fit w-fit items-center rounded-xl px-5 py-1 text-center ring-2 ring-blue-700 transition-all duration-300 hover:bg-blue-700"
+							class="flex h-fit w-fit items-center rounded-xl px-5 py-1 text-center ring-2 ring-orange-600 transition-all duration-300 hover:bg-orange-600"
 						>
-							TypeScript
-						</span>
-						<span
-							class="flex h-fit w-fit items-center rounded-xl px-5 py-1 text-center ring-2 ring-blue-400 transition-all duration-300 hover:bg-blue-400"
-						>
-							React
+							Rust
 						</span>
 					</div>
-					<p class="xs:text-lg my-5 px-5 text-center text-[12px] md:text-3xl">
-						Simple realtime weather forecast app that uses Open Meteo API to get the information of
-						the weather.
+					<p class="xs:text-lg my-5 px-2.5 text-center text-[12px] md:text-3xl">
+						Простой эмулятор игровой консоли на Rust, запускающий старые игры 70-х годов. Один из
+						моих первых проектов на Rust.
 					</p>
 				</div>
 			</li>
