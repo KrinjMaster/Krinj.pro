@@ -4,6 +4,15 @@
 
 	let age = new Date().getFullYear() - 2008;
 
+	const name = 'Макс';
+	const greeting = `Привет, я ${name}`;
+
+	const forms: Record<string, string> = { one: 'год', few: 'года', many: 'лет' };
+	const yearWord = forms[new Intl.PluralRules('ru').select(age)] ?? 'лет';
+
+	const bioWords =
+		`Мне ${age} ${yearWord}, я разработчик, который стремится создавать что-то`.split(' ');
+
 	onMount(() => {
 		animate(
 			'#first_curve',
@@ -89,104 +98,44 @@
 	<div class="z-[2] flex h-full w-full xl:w-fit">
 		<div class="jusitify-start flex w-full flex-col md:justify-center">
 			<span
-				class="greeting-text xs:text-5xl flex flex-wrap justify-center gap-0 overflow-clip text-4xl font-extrabold sm:text-7xl md:text-8xl lg:text-8xl xl:justify-start xl:pl-3.5 xl:text-8xl 2xl:pl-2.5 2xl:text-9xl"
+				class="greeting-text xs:text-5xl flex flex-wrap justify-center gap-x-[0.25em] overflow-clip text-4xl font-extrabold sm:text-7xl md:text-8xl lg:text-8xl xl:justify-start xl:pl-3.5 xl:text-8xl 2xl:pl-2.5 2xl:text-9xl"
+				aria-label={greeting}
 			>
-				<p>H</p>
-				<p>i</p>
-				<p>,</p>
-				<span>&nbsp;</span>
-				<p>I</p>
-				<p>'</p>
-				<p>m</p>
-				<span>&nbsp;</span>
-				<p>M</p>
-				<p>a</p>
-				<p>x</p>
+				{#each greeting.split(' ') as word, i}
+					<span class="flex" aria-hidden="true">
+						{#each [...word] as char}
+							<p class={`${i === 0 ? 'text-7xl' : ''}`}>{char}</p>
+						{/each}
+					</span>
+
+					{#if i === 0}
+						<span class="basis-full"></span>
+					{/if}
+				{/each}
 			</span>
 			<div
-				class="short-bio xs:text-sm mt-2.5 flex flex-wrap justify-center px-2.5 pl-4.5 text-[0.75rem] font-normal sm:text-lg md:mt-0 md:text-3xl lg:text-lg xl:w-[80%] xl:justify-start xl:text-lg 2xl:text-xl"
+				class="short-bio xs:text-sm mt-2.5 flex flex-wrap justify-center gap-x-[0.3em] px-2.5 pl-4.5 text-[0.75rem] font-normal sm:text-lg md:mt-0 md:text-3xl lg:text-lg xl:w-[80%] xl:justify-start xl:text-lg 2xl:text-xl"
 			>
-				<p>I'm</p>
-				<span>&nbsp;</span>
-				<p>a</p>
-				<span>&nbsp;</span>
-				<p>{age}</p>
-				<span>&nbsp;</span>
-				<p>a</p>
-				<span>&nbsp;</span>
-				<p>year</p>
-				<span>&nbsp;</span>
-				<p>old</p>
-				<span>&nbsp;</span>
-				<p>developer</p>
-				<span>&nbsp;</span>
-				<p>who</p>
-				<span>&nbsp;</span>
-				<p>strives</p>
-				<span>&nbsp;</span>
-				<p>to</p>
-				<span>&nbsp;</span>
-				<p>create</p>
-				<span>&nbsp;</span>
-				<p>something</p>
-				<span>&nbsp;</span>
-				<div class="xs:w-22 flex w-19 flex-col items-center md:w-44 lg:w-27 xl:w-28 2xl:w-30">
+				{#each bioWords as word}
+					<p>{word}</p>
+				{/each}
+				<div class="xs:w-22 flex w-19 flex-col items-center md:w-52 lg:w-27 xl:w-28 2xl:w-[11rem]">
 					<p
-						class=" bg-gradient-to-r from-[#525AFF] to-indigo-500 bg-clip-text font-extrabold text-transparent"
+						class="bg-gradient-to-r from-[#525AFF] to-indigo-500 bg-clip-text font-extrabold text-transparent"
 					>
-						beautiful
+						прекрасное
 					</p>
 					<div
 						class="motion-preset-slide-left-lg motion-delay-800 shadow-wavy-dash-container relative bottom-2 flex justify-center overflow-clip md:bottom-3"
 					>
-						<img
-							loading="lazy"
-							alt="wavy-dash"
-							src="/wavy-dash.svg"
-							class="animate-marquee w-5 md:w-8 lg:w-6"
-						/>
-						<img
-							loading="lazy"
-							alt="wavy-dash"
-							src="/wavy-dash.svg"
-							class="animate-marquee w-5 md:w-8 lg:w-6"
-						/>
-						<img
-							loading="lazy"
-							alt="wavy-dash"
-							src="/wavy-dash.svg"
-							class="animate-marquee w-5 md:w-8 lg:w-6"
-						/>
-						<img
-							loading="lazy"
-							alt="wavy-dash"
-							src="/wavy-dash.svg"
-							class="animate-marquee w-5 md:w-8 lg:w-6"
-						/>
-						<img
-							loading="lazy"
-							alt="wavy-dash"
-							src="/wavy-dash.svg"
-							class="animate-marquee w-5 md:w-8 lg:w-6"
-						/>
-						<img
-							loading="lazy"
-							alt="wavy-dash"
-							src="/wavy-dash.svg"
-							class="animate-marquee w-5 md:w-8 lg:w-6"
-						/>
-						<img
-							loading="lazy"
-							alt="wavy-dash"
-							src="/wavy-dash.svg"
-							class="animate-marquee w-5 md:w-8 lg:w-6"
-						/>
-						<img
-							loading="lazy"
-							alt="wavy-dash"
-							src="/wavy-dash.svg"
-							class="animate-marquee w-5 md:w-8 lg:w-6"
-						/>
+						{#each Array(10) as _}
+							<img
+								loading="lazy"
+								alt=""
+								src="/wavy-dash.svg"
+								class="animate-marquee w-5 md:w-8 lg:w-6"
+							/>
+						{/each}
 					</div>
 				</div>
 			</div>

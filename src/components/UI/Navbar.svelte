@@ -35,14 +35,20 @@
 				/></a
 			>
 		</li>
-		<li class="text-sm sm:text-xl lg:text-2xl">
-			<a href="#about">ABOUT</a>
+		<li
+			class="w-48 text-center text-sm transition-all duration-200 ease-in-out hover:tracking-widest sm:text-xl lg:text-2xl"
+		>
+			<a href="#about">ОБО МНЕ</a>
 		</li>
-		<li class="text-sm sm:text-xl lg:text-2xl">
-			<a href="#work">WORK</a>
+		<li
+			class="w-60 text-center text-sm transition-all duration-200 ease-in-out hover:tracking-widest sm:text-xl lg:text-2xl"
+		>
+			<a href="#work">ПОРТФОЛИО</a>
 		</li>
-		<li class="text-sm sm:text-xl lg:text-2xl">
-			<a href="#contacts">CONTACTS</a>
+		<li
+			class="w-52 text-center text-sm transition-all duration-200 ease-in-out hover:tracking-widest sm:text-xl lg:text-2xl"
+		>
+			<a href="#contacts">КОНТАКТЫ</a>
 		</li>
 	</ul>
 </nav>
